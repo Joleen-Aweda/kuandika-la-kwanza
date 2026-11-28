@@ -49932,6 +49932,7 @@ function useAtomValueWithDelay<Value>(
         showSignLanguage ? /* @__PURE__ */ (0, import_jsx_runtime84.jsx)(
           DockIconButton,
           {
+            tooltip: "lugha ya alama",
             ariaLabel: t("sign-language-label") || "Sign language",
             pressed: signLanguage,
             onClick: toggleSignLanguage,
